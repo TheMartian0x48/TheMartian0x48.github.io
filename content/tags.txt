@@ -1,0 +1,17 @@
+# The tag vocabulary. One tag per line; blank lines and #-comments are ignored.
+#
+# This list is the single source of truth. A post's `tags:` must match an entry
+# here exactly — the build fails on anything else rather than inventing a tag.
+# That is deliberate: the generator never normalises a tag, so the spelling you
+# choose here is the only spelling that can exist. It is also why entries are
+# restricted to lowercase letters, digits and hyphens, which makes
+# `mathCalculus` impossible to register in the first place.
+#
+# Adding a tag is a two-step edit: add the line here, then use it in a post.
+# A tag listed here but used by no post is fine and emits no page.
+
+cmark
+fixture
+odin
+static-site
+testing
