@@ -1,0 +1,11 @@
+# Build artefacts
+.build/
+.cache/
+
+# Node side of the build (restored with `npm install` in src/bridge)
+src/bridge/node_modules/
+
+# Scratch probe pages used when measuring layout in headless Chrome
+_*.html
+
+

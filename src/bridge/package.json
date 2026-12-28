@@ -1,0 +1,14 @@
+{
+  "name": "themartian-bridge",
+  "private": true,
+  "type": "module",
+  "description": "Build-time Shiki highlighting + KaTeX math rendering for the Odin generator.",
+  "comment": "Versions are pinned exactly: the corporate Nexus firewall quarantines the newest releases (shiki 4.8.2 and @ungap/structured-clone 1.4.1 are both 403). Bump only after checking the tarball is served.",
+  "dependencies": {
+    "katex": "0.19.1",
+    "shiki": "4.4.0"
+  },
+  "overrides": {
+    "@ungap/structured-clone": "1.3.4"
+  }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+		<title>Posts · TheMartian0x48</title>
+		<meta name="description" content="All 0 posts by Aditya Kumar Singh.">
+		<meta name="author" content="Aditya Kumar Singh">
+		<link rel="canonical" href="https://themartian0x48.github.io/blog/">
+		<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="Posts · TheMartian0x48">
+		<meta property="og:description" content="All 0 posts by Aditya Kumar Singh.">
+		<meta property="og:url" content="https://themartian0x48.github.io/blog/">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="/static/css/main.css">
+		<link rel="stylesheet" href="/static/css/katex.css">
+	</head>
+	<body>
+		<div class="wrap">
+			<header>
+				<p class="site-id"><a href="/"><span class="sigil">~</span>/TheMartian0x48</a></p>
+				<nav>
+					<a href="/">home</a>
+<a href="/blog/" aria-current="page">blog</a>
+<a href="/tags/">tags</a>
+<a href="/about/">about</a>
+ <button class="theme-toggle" id="theme-toggle" type="button" hidden title="Theme: light" aria-label="Theme: light">
+						<svg class="ico ico-light" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+							<circle cx="8" cy="8" r="3.4" fill="currentColor"/>
+							<g stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+								<path d="M8 .9v1.8M8 13.3v1.8M.9 8h1.8M13.3 8h1.8M2.9 2.9l1.3 1.3M11.8 11.8l1.3 1.3M13.1 2.9l-1.3 1.3M4.2 11.8l-1.3 1.3"/>
+							</g>
+						</svg>
+						<svg class="ico ico-dark" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+							<path d="M13.3 9.8A5.8 5.8 0 0 1 6.2 2.7a5.9 5.9 0 1 0 7.1 7.1z" fill="currentColor"/>
+						</svg>
+					</button>
+				</nav>
+			</header>
+			<section>
+	<h2>posts</h2>
+	<p>Nothing published yet.</p>
+	<ul class="posts">
+</ul>
+
+</section>
+
+			<footer>
+				<a href="https://github.com/TheMartian0x48">github</a>
+				<a href="https://x.com/TheMartian0x48">x</a>
+				<a href="https://linkedin.com/in/themartian0x48">linkedin</a>
+			</footer>
+		</div>
+		<script>
+			(function(){
+				var root = document.documentElement,
+				btn  = document.getElementById("theme-toggle");
+				if (!btn) return;
+				btn.hidden = false;
+
+				// Two states only. Light is the default, so an unset data-theme
+				// means light; from the first click on, it is always explicit.
+				function describe() {
+					var text = "Theme: " + (root.dataset.theme || "light");
+					btn.title = text;
+					btn.setAttribute("aria-label", text);
+				}
+				describe();
+
+				btn.addEventListener("click", function () {
+					var next = (root.dataset.theme || "light") === "light" ? "dark" : "light";
+					try {
+						localStorage.setItem("theme", next);
+					} catch (e) { /* private browsing; the choice just will not persist */ }
+					root.dataset.theme = next;
+					describe();
+				});
+		})();
+		</script>
+	</body>
+</html>
